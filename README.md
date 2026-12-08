@@ -4,7 +4,7 @@ IT specialist for application development from Nuremberg, Germany. I mostly buil
 
 From **February 2027** I'm looking for a position as an application developer.
 
-**Tech I use:** C#, .NET, Blazor, .NET MAUI, SQL, Docker, Linux, Proxmox, Python, Arduino/C++
+**Tech I use:** C#, .NET, Blazor, .NET MAUI, SQL, Docker, Linux, Proxmox, Python and a little Arduino/C++
 
 **Find me:** [it-tobi.dev](https://it-tobi.dev) · [LinkedIn](https://www.linkedin.com/in/tobias-baierlein-2755743b8/)
 
@@ -17,7 +17,7 @@ Fachinformatiker für Anwendungsentwicklung aus Nürnberg. Ich entwickle am lieb
 
 Ab **Februar 2027** suche ich eine Stelle als Anwendungsentwickler.
 
-**Technik:** C#, .NET, Blazor, .NET MAUI, SQL, Docker, Linux, Proxmox, Python and a little Arduino/C++
+**Technik:** C#, .NET, Blazor, .NET MAUI, SQL, Docker, Linux, Proxmox, Python und ein bisschen Arduino/C++
 
 **Mehr über mich:** [it-tobi.dev](https://it-tobi.dev) · [LinkedIn](https://www.linkedin.com/in/tobias-baierlein-2755743b8/)
 

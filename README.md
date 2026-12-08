@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Tobi
 
-<!--
-**it-tobib/it-tobib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT specialist for application development from Nuremberg, Germany. I mostly build with C# and .NET and like working with MySQL/MariaDB and PostgreSQL. In my spare time I run a homelab with Proxmox and design parts for 3D printing.
 
-Here are some ideas to get you started:
+From **February 2027** I'm looking for a position as an application developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** C#, .NET, Blazor, .NET MAUI, SQL, Docker, Linux, Proxmox, Python, Arduino/C++
+
+**Find me:** [it-tobi.dev](https://it-tobi.dev) · [LinkedIn](https://www.linkedin.com/in/tobias-baierlein-2755743b8/)
+
+<details>
+<summary>Deutsch</summary>
+
+<br>
+
+Fachinformatiker für Anwendungsentwicklung aus Nürnberg. Ich entwickle am liebsten mit C# und .NET und arbeite gerne mit MySQL/MariaDB und PostgreSQL. In meiner Freizeit betreibe ich ein Homelab mit Proxmox und entwerfe Bauteile für den 3D-Druck.
+
+Ab **Februar 2027** suche ich eine Stelle als Anwendungsentwickler.
+
+**Technik:** C#, .NET, Blazor, .NET MAUI, SQL, Docker, Linux, Proxmox, Python, Arduino/C++
+
+**Mehr über mich:** [it-tobi.dev](https://it-tobi.dev) · [LinkedIn](https://www.linkedin.com/in/tobias-baierlein-2755743b8/)
+
+</details>

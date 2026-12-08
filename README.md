@@ -17,7 +17,7 @@ Fachinformatiker für Anwendungsentwicklung aus Nürnberg. Ich entwickle am lieb
 
 Ab **Februar 2027** suche ich eine Stelle als Anwendungsentwickler.
 
-**Technik:** C#, .NET, Blazor, .NET MAUI, SQL, Docker, Linux, Proxmox, Python, Arduino/C++
+**Technik:** C#, .NET, Blazor, .NET MAUI, SQL, Docker, Linux, Proxmox, Python and a little Arduino/C++
 
 **Mehr über mich:** [it-tobi.dev](https://it-tobi.dev) · [LinkedIn](https://www.linkedin.com/in/tobias-baierlein-2755743b8/)
 
